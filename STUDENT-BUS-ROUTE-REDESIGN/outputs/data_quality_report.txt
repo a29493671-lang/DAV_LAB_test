@@ -1,0 +1,76 @@
+DATA QUALITY AND PREPROCESSING REPORT
+=====================================
+Original records: 2025
+Original attributes: 28
+Duplicate records identified: 25
+Duplicate records removed: 25
+Records after duplicate removal: 2000
+Missing values before preprocessing: 409
+Numerical missing values imputed: 269
+Categorical missing values imputed: 110
+Missing values after preprocessing: 0
+Numerical columns processed: 11
+Categorical columns processed: 16
+Cleaned records: 2000
+Cleaned attributes: 28
+Routes identified: 17
+
+MISSING VALUES BEFORE PREPROCESSING BY COLUMN:
+Trip_ID                         0
+Route_ID                        0
+Bus_ID                          0
+Distance_km                     0
+Scheduled_Duration_Minutes      0
+Actual_Duration_Minutes        60
+Number_of_Students             71
+Seating_Capacity                0
+Fuel_Consumption_Litres       105
+Number_of_Stops                 0
+Traffic_Condition              61
+Delay_Minutes                  62
+Trip_Date                       0
+Day_of_Week                     0
+Departure_Time                  0
+Arrival_Time                    0
+Peak_Hour                       0
+Weather_Condition              50
+Average_Speed_kmph              0
+Occupancy_Percentage            0
+Fuel_Per_Km                     0
+Delay_Category                  0
+Route_Distance_Category         0
+Overcrowding_Status             0
+Passenger_Load_Category         0
+Fuel_Efficiency_Category        0
+Trip_Status                     0
+Driver_ID                       0
+
+MISSING VALUES AFTER PREPROCESSING BY COLUMN:
+Trip_ID                       0
+Route_ID                      0
+Bus_ID                        0
+Distance_km                   0
+Scheduled_Duration_Minutes    0
+Actual_Duration_Minutes       0
+Number_of_Students            0
+Seating_Capacity              0
+Fuel_Consumption_Litres       0
+Number_of_Stops               0
+Traffic_Condition             0
+Delay_Minutes                 0
+Trip_Date                     0
+Day_of_Week                   0
+Departure_Time                0
+Arrival_Time                  0
+Peak_Hour                     0
+Weather_Condition             0
+Average_Speed_kmph            0
+Occupancy_Percentage          0
+Fuel_Per_Km                   0
+Delay_Category                0
+Route_Distance_Category       0
+Overcrowding_Status           0
+Passenger_Load_Category       0
+Fuel_Efficiency_Category      0
+Trip_Status                   0
+Driver_ID                     0

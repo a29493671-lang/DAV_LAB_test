@@ -1,0 +1,26 @@
+PROJECT FINDINGS AND RECOMMENDATIONS
+====================================
+Records analysed: 2000
+Routes analysed: 17
+Average delay: 15.77 minutes
+Average occupancy: 82.03%
+
+TOP PRIORITY ROUTES:
+Route_ID  Distance_km  Number_of_Students  Delay_Minutes  Fuel_Consumption_Litres  Occupancy_Percentage  Fuel_Per_Km  Priority_Score  Priority_Rank
+     R08    34.318876           56.449438      19.516854                19.352472             94.082397     0.560381       74.736404              1
+     R12    37.961250           47.965909      16.859659                20.171534             79.943182     0.531361       71.069886              2
+    r08     34.344000           51.900000      16.450000                18.715000             86.500000     0.544998       69.960000              3
+     R11    24.039898           55.132653      18.328061                12.860867            110.265306     0.534582       66.132551              4
+Route_11    24.030000           50.100000      25.770000                12.649000            100.200000     0.526414       65.666000              5
+     R07    20.983317           58.326633      16.744221                10.210452            116.653266     0.486652       62.114573              6
+    R03     18.629000           58.000000      18.660000                 9.906000            116.000000     0.531752       62.076000              7
+     R05    28.005143           45.621429      15.664286                14.972571             82.948052     0.534678       61.095273              8
+Route-05    27.879000           44.900000      13.300000                14.232000             81.636364     0.510356       58.274909              9
+     R03    18.514341           54.243902      17.557073                 9.096439            108.487805     0.491337       57.762049             10
+
+RECOMMENDATIONS:
+1. Review routes with high delays.
+2. Monitor routes with high passenger occupancy.
+3. Improve fuel efficiency.
+4. Use route clusters to support planning.
+5. Optimize bus schedules and stops.
